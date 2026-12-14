@@ -8,6 +8,14 @@ KI-Assistenten, der Recruitern Fragen zum Profil beantwortet (RAG-Chatbot mit Cl
 | [`frontend/`](frontend/) | React 19, Vite, D3, i18next | [`frontend/README.md`](frontend/README.md) |
 | [`backend/`](backend/) | FastAPI, hybride Suche (BM25 + lokale Embeddings), Claude | [`backend/README.md`](backend/README.md) |
 
+> **Hinweis zur Git-Historie:** Dieses Repo ist die öffentliche Fassung des Codes und hat deshalb
+> kaum Commits. Ursprünglich war das Repo nicht zur Veröffentlichung gedacht, und private Dateien
+> (Zeugnisse, Wissensbasis, persönliche Unterlagen) lagen direkt mit im Repo. Als ich mich
+> entschieden habe, den Code doch zu veröffentlichen, mussten diese Dateien vollständig entfernt
+> werden, auch aus der Historie. Deshalb wurde das öffentliche Repo ohne die alte Historie neu
+> angelegt. Die privaten Inhalte liegen jetzt in einem eigenen privaten Repo, das das Backend beim
+> Start selbst holt (siehe [Stand](#stand-oktober-2026)).
+
 ## Stand (Oktober 2026)
 
 ```
